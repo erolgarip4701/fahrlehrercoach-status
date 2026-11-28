@@ -10,6 +10,9 @@
     "schedule": [
       {
         "cron": "2-57/5 * * * *"
+      },
+      {
+        "cron": "17 3 * * *"
       }
     ],
     "workflow_dispatch": {}
@@ -40,7 +43,7 @@
           "name": "Öffentliche Zustandsprüfungen ausführen",
           "uses": "upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc",
           "with": {
-            "command": "update"
+            "command": "${{ github.event.schedule == '17 3 * * *' && 'response-time' || 'update' }}"
           },
           "env": {
             "GH_PAT": "${{ github.token }}",
