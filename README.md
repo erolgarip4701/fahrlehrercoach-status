@@ -2,11 +2,11 @@
 
 Dieser getrennte Upptime-Monitor prüft ausschließlich die öffentlichen technischen Zustandsadressen. Anwendungscode, Kunden- und Zugangsdaten gehören nicht in dieses Repository.
 
-| Prüfung | Adresse |
-| --- | --- |
-| Webdienst | https://fahrlehrercoach.de/health/live |
-| Datenbankbereitschaft | https://fahrlehrercoach.de/health/ready |
-| Hintergrunddienste | https://fahrlehrercoach.de/health/operations |
+| Prüfung               | Adresse                                      |
+| --------------------- | -------------------------------------------- |
+| Webdienst             | https://fahrlehrercoach.de/health/live       |
+| Datenbankbereitschaft | https://fahrlehrercoach.de/health/ready      |
+| Hintergrunddienste    | https://fahrlehrercoach.de/health/operations |
 
 Der Workflow **FahrlehrerCoach Monitoring** läuft nach Änderungen der Konfiguration, manuell und ungefähr alle fünf Minuten auf einem Standard-GitHub-Linux-Runner. Ein Lauf prüft HTTP 200 und den Antwortstatus `ok`; Resultate stehen in der Messhistorie und Störungen in Issues. GitHub-Zeitpläne sind Best Effort, keine garantierte Fünf-Minuten-Alarmzeit.
 
