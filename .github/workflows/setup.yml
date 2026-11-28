@@ -15,12 +15,8 @@
 
 
 name: Setup CI
+# Optionale Upptime-Vorlagenaufgaben: nur nach bewusster manueller Auswahl.
 on:
-  push:
-    paths:
-      - ".upptimerc.yml"
-  repository_dispatch:
-    types: [setup]
   workflow_dispatch:
 concurrency:
   group: ${{ github.repository }}-${{ github.head_ref || github.ref_name }}-upptime

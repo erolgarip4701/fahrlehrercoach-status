@@ -15,14 +15,8 @@
 
 
 name: Static Site CI
+# Optionale Upptime-Vorlagenaufgaben: nur nach bewusster manueller Auswahl.
 on:
-  push:
-    paths:
-      - "assets/**"
-  schedule:
-    - cron: "0 1 * * *"
-  repository_dispatch:
-    types: [static_site]
   workflow_dispatch:
 concurrency:
   group: ${{ github.repository }}-${{ github.head_ref || github.ref_name }}-upptime

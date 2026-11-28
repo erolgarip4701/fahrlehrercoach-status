@@ -15,11 +15,8 @@
 
 
 name: Response Time CI
+# Optionale Upptime-Vorlagenaufgaben: nur nach bewusster manueller Auswahl.
 on:
-  schedule:
-    - cron: "0 23 * * *"
-  repository_dispatch:
-    types: [response_time]
   workflow_dispatch:
 concurrency:
   group: ${{ github.repository }}-${{ github.head_ref || github.ref_name }}-upptime
