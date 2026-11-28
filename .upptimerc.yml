@@ -48,7 +48,7 @@
     {
       "name": "Einmalige Alarmprobe - Einrichtung",
       "slug": "alarmprobe-einrichtung",
-      "url": "https://fahrlehrercoach.de/health/alarmprobe-einrichtung-20261128",
+      "url": "https://fahrlehrercoach.de/health/live",
       "method": "GET",
       "expectedStatusCodes": [
         200
