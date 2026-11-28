@@ -4,19 +4,19 @@
     "url": "https://fahrlehrercoach.de/health/live",
     "icon": "https://icons.duckduckgo.com/ip3/fahrlehrercoach.de.ico",
     "slug": "webdienst",
-    "status": "down",
-    "uptime": "26.87%",
-    "uptimeDay": "26.87%",
-    "uptimeWeek": "26.87%",
-    "uptimeMonth": "26.87%",
-    "uptimeYear": "26.87%",
-    "time": 406,
-    "timeDay": 406,
-    "timeWeek": 406,
-    "timeMonth": 406,
-    "timeYear": 406,
+    "status": "up",
+    "uptime": "8.01%",
+    "uptimeDay": "8.01%",
+    "uptimeWeek": "8.01%",
+    "uptimeMonth": "8.01%",
+    "uptimeYear": "8.01%",
+    "time": 511,
+    "timeDay": 511,
+    "timeWeek": 511,
+    "timeMonth": 511,
+    "timeYear": 511,
     "dailyMinutesDown": {
-      "2026-11-28": 1
+      "2026-11-28": 5
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://fahrlehrercoach.de/health/ready",
     "icon": "https://icons.duckduckgo.com/ip3/fahrlehrercoach.de.ico",
     "slug": "datenbank",
-    "status": "down",
-    "uptime": "36.69%",
-    "uptimeDay": "36.69%",
-    "uptimeWeek": "36.69%",
-    "uptimeMonth": "36.69%",
-    "uptimeYear": "36.69%",
-    "time": 518,
-    "timeDay": 518,
-    "timeWeek": 518,
-    "timeMonth": 518,
-    "timeYear": 518,
+    "status": "up",
+    "uptime": "7.07%",
+    "uptimeDay": "7.07%",
+    "uptimeWeek": "7.07%",
+    "uptimeMonth": "7.07%",
+    "uptimeYear": "7.07%",
+    "time": 562,
+    "timeDay": 562,
+    "timeWeek": 562,
+    "timeMonth": 562,
+    "timeYear": 562,
     "dailyMinutesDown": {
-      "2026-11-28": 0
+      "2026-11-28": 4
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "https://fahrlehrercoach.de/health/operations",
     "icon": "https://icons.duckduckgo.com/ip3/fahrlehrercoach.de.ico",
     "slug": "hintergrunddienste",
-    "status": "down",
-    "uptime": "72.08%",
-    "uptimeDay": "72.08%",
-    "uptimeWeek": "72.08%",
-    "uptimeMonth": "72.08%",
-    "uptimeYear": "72.08%",
-    "time": 330,
-    "timeDay": 330,
-    "timeWeek": 330,
-    "timeMonth": 330,
-    "timeYear": 330,
+    "status": "up",
+    "uptime": "6.27%",
+    "uptimeDay": "6.27%",
+    "uptimeWeek": "6.27%",
+    "uptimeMonth": "6.27%",
+    "uptimeYear": "6.27%",
+    "time": 462,
+    "timeDay": 462,
+    "timeWeek": 462,
+    "timeMonth": 462,
+    "timeYear": 462,
     "dailyMinutesDown": {
-      "2026-11-28": 0
+      "2026-11-28": 4
     }
   }
 ]
