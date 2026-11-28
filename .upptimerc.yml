@@ -44,20 +44,6 @@
       "maxRedirects": 0,
       "connectTimeout": 10,
       "requestTimeout": 20
-    },
-    {
-      "name": "Einmalige Alarmprobe - Einrichtung",
-      "slug": "alarmprobe-einrichtung",
-      "url": "https://fahrlehrercoach.de/health/live",
-      "method": "GET",
-      "expectedStatusCodes": [
-        200
-      ],
-      "maxResponseTime": 5000,
-      "__dangerous__body_down_if_regex_missing": "(?:^|\\r?\\n\\r?\\n)\\s*\\{\\s*\"status\"\\s*:\\s*\"ok\"\\s*\\}\\s*$",
-      "maxRedirects": 0,
-      "connectTimeout": 10,
-      "requestTimeout": 20
     }
   ],
   "assignees": [
