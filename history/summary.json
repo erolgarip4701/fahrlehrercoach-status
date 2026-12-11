@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
-    "time": 558,
-    "timeDay": 606,
-    "timeWeek": 530,
-    "timeMonth": 558,
-    "timeYear": 558,
+    "time": 562,
+    "timeDay": 603,
+    "timeWeek": 541,
+    "timeMonth": 562,
+    "timeYear": 562,
     "dailyMinutesDown": {
       "2026-11-28": 5
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
-    "time": 526,
-    "timeDay": 547,
-    "timeWeek": 472,
-    "timeMonth": 526,
-    "timeYear": 526,
+    "time": 527,
+    "timeDay": 543,
+    "timeWeek": 482,
+    "timeMonth": 527,
+    "timeYear": 527,
     "dailyMinutesDown": {
       "2026-11-28": 4
     }
@@ -44,19 +44,20 @@
     "url": "https://fahrlehrercoach.de/health/operations",
     "icon": "https://icons.duckduckgo.com/ip3/fahrlehrercoach.de.ico",
     "slug": "hintergrunddienste",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 507,
-    "timeDay": 522,
-    "timeWeek": 499,
-    "timeMonth": 507,
-    "timeYear": 507,
+    "status": "up",
+    "uptime": "98.78%",
+    "uptimeDay": "84.58%",
+    "uptimeWeek": "97.80%",
+    "uptimeMonth": "98.78%",
+    "uptimeYear": "98.78%",
+    "time": 512,
+    "timeDay": 561,
+    "timeWeek": 510,
+    "timeMonth": 512,
+    "timeYear": 512,
     "dailyMinutesDown": {
-      "2026-11-28": 4
+      "2026-11-28": 4,
+      "2026-12-11": 222
     }
   }
 ]
