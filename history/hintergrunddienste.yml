@@ -1,7 +1,7 @@
 url: https://fahrlehrercoach.de/health/operations
-status: up
-code: 200
-responseTime: 511
-lastUpdated: 2026-12-10T18:09:40.541Z
+status: down
+code: 503
+responseTime: 533
+lastUpdated: 2026-12-11T15:50:15.063Z
 startTime: 2026-11-28T21:25:31.849Z
 generator: Upptime <https://github.com/upptime/upptime>
